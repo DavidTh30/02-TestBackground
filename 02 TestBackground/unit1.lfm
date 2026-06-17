@@ -1,0 +1,143 @@
+object Form1: TForm1
+  Left = 431
+  Height = 603
+  Top = 20
+  Width = 589
+  BorderIcons = [biSystemMenu, biMinimize]
+  BorderStyle = bsSingle
+  Caption = 'Tutorials 2: Display Background'
+  ClientHeight = 603
+  ClientWidth = 589
+  OnClose = FormClose
+  OnCreate = FormCreate
+  OnDestroy = FormDestroy
+  Position = poWorkAreaCenter
+  LCLVersion = '3.4.0.0'
+  object Button1: TButton
+    Left = 224
+    Height = 40
+    Top = 24
+    Width = 72
+    Caption = 'Start Loop'
+    TabOrder = 0
+    OnClick = Button1Click
+  end
+  object Button2: TButton
+    Left = 296
+    Height = 40
+    Top = 24
+    Width = 72
+    Caption = '50 Frame'
+    TabOrder = 1
+    OnClick = Button2Click
+  end
+  object Button3: TButton
+    Left = 368
+    Height = 40
+    Top = 24
+    Width = 72
+    Caption = '35 Frame'
+    TabOrder = 2
+    OnClick = Button3Click
+  end
+  object Button4: TButton
+    Left = 512
+    Height = 40
+    Top = 24
+    Width = 72
+    Caption = 'Stop'
+    TabOrder = 3
+    OnClick = Button4Click
+  end
+  object PaintBox2: TPaintBox
+    Left = 8
+    Height = 344
+    Top = 72
+    Width = 576
+    OnMouseDown = PaintBox2MouseDown
+    OnMouseLeave = PaintBox2MouseLeave
+    OnMouseMove = PaintBox2MouseMove
+    OnMouseUp = PaintBox2MouseUp
+  end
+  object Button5: TButton
+    Left = 440
+    Height = 40
+    Top = 24
+    Width = 72
+    Caption = '10 Frame'
+    TabOrder = 4
+    OnClick = Button5Click
+  end
+  object PaintBox3: TPaintBox
+    Left = 96
+    Height = 184
+    Top = 416
+    Width = 64
+    OnMouseDown = PaintBox2MouseDown
+    OnMouseLeave = PaintBox2MouseLeave
+    OnMouseMove = PaintBox2MouseMove
+    OnMouseUp = PaintBox2MouseUp
+  end
+  object PaintBox4: TPaintBox
+    Left = 272
+    Height = 184
+    Top = 416
+    Width = 40
+    OnMouseDown = PaintBox2MouseDown
+    OnMouseLeave = PaintBox2MouseLeave
+    OnMouseMove = PaintBox2MouseMove
+    OnMouseUp = PaintBox2MouseUp
+  end
+  object PaintBox5: TPaintBox
+    Left = 424
+    Height = 184
+    Top = 416
+    Width = 40
+    OnMouseDown = PaintBox2MouseDown
+    OnMouseLeave = PaintBox2MouseLeave
+    OnMouseMove = PaintBox2MouseMove
+    OnMouseUp = PaintBox2MouseUp
+  end
+  object Label1: TLabel
+    Left = 12
+    Height = 15
+    Top = 488
+    Width = 79
+    Caption = 'Grid bitmap=>'
+    ParentColor = False
+    Visible = False
+  end
+  object Label2: TLabel
+    Left = 192
+    Height = 30
+    Top = 490
+    Width = 78
+    Caption = 'Copy and'#13#10'replace grid=>'
+    ParentColor = False
+    Visible = False
+  end
+  object Label3: TLabel
+    Left = 344
+    Height = 15
+    Top = 488
+    Width = 72
+    Caption = 'Zoom grid=>'
+    ParentColor = False
+    Visible = False
+  end
+  object Label4: TLabel
+    Left = 288
+    Height = 16
+    Top = 0
+    Width = 199
+    Caption = 'Tutorials 2: Display Background'
+    Font.CharSet = ANSI_CHARSET
+    Font.Height = -13
+    Font.Name = 'Arial Narrow'
+    Font.Pitch = fpVariable
+    Font.Quality = fqDraft
+    Font.Style = [fsBold]
+    ParentColor = False
+    ParentFont = False
+  end
+end
